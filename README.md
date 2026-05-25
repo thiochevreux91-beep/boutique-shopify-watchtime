@@ -1,5 +1,8 @@
 # WatchTime — Boutique Shopify
 
+![Licence MIT](https://img.shields.io/badge/licence-MIT-blue.svg)
+![Shopify](https://img.shields.io/badge/Shopify-compatible-96bf48.svg)
+
 Boutique en ligne de montres de luxe et de collection, propulsée par Shopify.
 
 ## À propos
